@@ -17,10 +17,9 @@
 
 | Project | What it does |
 |:--|:--|
-| [**Sfari-Jouets**](https://sfari-jouets.com/) | Educational toy store in Arabic, French and English, with a sales and stock dashboard for the owner |
 | [**Kidsland**](https://kidsland-shop.com/) | Second store for the same owner, with its own brand and catalog on a shared foundation |
-| [**FC Consulting**](https://fc-consulting-training.com/) | Training and therapy bookings for a Geneva wellness practice, with a full admin area |
 | [**Chouikhi Travel Agency**](https://www.chouikhi-travel-agency.com/) | Bus hire across Tunisia: fleet, services and booking requests |
+| [**FC Consulting**](https://fc-consulting-training.com/) | Training and therapy bookings for a Geneva wellness practice, with a full admin area |
 | [**SwarmReduce**](https://github.com/MontassarSN/SwarmReduce) | Fault-tolerant distributed MapReduce engine with a live dashboard, written from scratch in Python |
 
 The four client sites run on Next.js and Supabase. Their code is private, so the live sites show the work best.
